@@ -135,7 +135,7 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 10px 0;
+      padding: 10px 18px;
       gap: 12px;
       flex-wrap: wrap;
     }
@@ -654,149 +654,135 @@
       }
     }
 
+    /* Smooth anchor clearance beneath sticky header */
+    #appointment,
+    #reviews,
+    #services,
+    #location {
+      scroll-margin-top: 96px;
+    }
+
+    /* Google Reviews container: cool motorsport silver surface so dark rating text & white cards both pop */
+    #reviews .elfsight-app-3c80d341-cf6f-448c-b00f-86c7a3e2a49e {
+      background: linear-gradient(180deg, #f1f5f9 0%, #e2e8f0 100%);
+      border: 1px solid rgba(203, 213, 225, 0.35);
+      border-radius: 14px;
+      padding: 24px 18px 18px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.32);
+      overflow: hidden;
+    }
+
+    /* Holiday Closure Banner */
+    .notice-bar.holiday-banner {
+      background: linear-gradient(90deg, #7f1d1d 0%, #b91c1c 50%, #7f1d1d 100%);
+      color: #ffffff;
+      text-align: center;
+      padding: 11px 16px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      line-height: 1.45;
+      border-bottom: 2px solid var(--gold);
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+    }
+
+    .notice-bar.holiday-banner .holiday-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 6px 12px;
+    }
+
+    .notice-bar.holiday-banner strong {
+      color: #fef08a;
+    }
+
+    .notice-bar.holiday-banner a {
+      color: #fde68a;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .notice-bar.holiday-banner a:hover {
+      color: #ffffff;
+    }
+
     @media (max-width: 640px) {
       .hero {
         padding: 28px 0;
       }
-      .nav-actions {
-        width: 100%;
-        gap: 6px;
+      #appointment,
+      #reviews,
+      #services,
+      #location {
+        scroll-margin-top: 120px;
       }
-      .nav-actions .btn {
-        padding: 8px 11px;
-        font-size: 0.8rem;
-        flex: 1 1 auto;
+      header .nav {
+        padding: 8px 12px;
+        gap: 8px;
+      }
+      header .brand {
+        gap: 9px;
+        min-width: 0;
+        max-width: 100%;
+      }
+      header .brand-logo {
+        width: 42px;
+        height: 42px;
+        border-radius: 8px;
+      }
+      header .brand-text {
+        min-width: 0;
+      }
+      header .brand-name {
+        font-size: 1.02rem;
+        letter-spacing: 0.02em;
+        line-height: 1.15;
+      }
+      header .brand-sub {
+        font-size: 0.65rem;
+        letter-spacing: 0.06em;
+      }
+      header .nav-actions {
+        width: 100%;
+        gap: 5px;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+      }
+      header .nav-actions .btn {
+        padding: 6px 7px;
+        font-size: 0.67rem;
+        gap: 4px;
+        flex: 0 1 auto;
+        white-space: nowrap;
+        min-width: 0;
+      }
+      header .nav-actions .btn svg {
+        width: 12px;
+        height: 12px;
+        flex-shrink: 0;
+      }
+      #reviews .elfsight-app-3c80d341-cf6f-448c-b00f-86c7a3e2a49e {
+        padding: 18px 10px 14px;
+      }
+      .notice-bar.holiday-banner {
+        padding: 9px 12px;
+        font-size: 0.84rem;
       }
     }
   </style>
-<style id="eurocars-polish-style">
-/* Smooth anchor clearance beneath sticky header */
-#appointment,
-#reviews,
-#services,
-#location {
-  scroll-margin-top: 96px;
-}
-
-/* Google Reviews container: cool motorsport silver surface so dark rating text & white cards both pop */
-#reviews .elfsight-app-3c80d341-cf6f-448c-b00f-86c7a3e2a49e {
-  background: linear-gradient(180deg, #f1f5f9 0%, #e2e8f0 100%);
-  border: 1px solid rgba(203, 213, 225, 0.35);
-  border-radius: 14px;
-  padding: 24px 18px 18px;
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.32);
-  overflow: hidden;
-}
-
-/* Preserve horizontal container padding on header nav */
-header .nav {
-  padding: 10px 18px;
-}
-
-/* Mobile header polish: compact height, clean left/right padding, all 3 buttons fit comfortably */
-@media (max-width: 640px) {
-  #appointment,
-  #reviews,
-  #services,
-  #location {
-    scroll-margin-top: 120px;
-  }
-  header .nav {
-    padding: 8px 12px;
-    gap: 8px;
-  }
-  header .brand {
-    gap: 9px;
-    min-width: 0;
-    max-width: 100%;
-  }
-  header .brand-logo {
-    width: 42px;
-    height: 42px;
-    border-radius: 8px;
-  }
-  header .brand-text {
-    min-width: 0;
-  }
-  header .brand-name {
-    font-size: 1.02rem;
-    letter-spacing: 0.02em;
-    line-height: 1.15;
-  }
-  header .brand-sub {
-    font-size: 0.65rem;
-    letter-spacing: 0.06em;
-  }
-  header .nav-actions {
-    width: 100%;
-    gap: 5px;
-    flex-wrap: nowrap;
-    justify-content: space-between;
-  }
-  header .nav-actions .btn {
-    padding: 6px 7px;
-    font-size: 0.67rem;
-    gap: 4px;
-    flex: 0 1 auto;
-    white-space: nowrap;
-    min-width: 0;
-  }
-  header .nav-actions .btn svg {
-    width: 12px;
-    height: 12px;
-    flex-shrink: 0;
-  }
-  #reviews .elfsight-app-3c80d341-cf6f-448c-b00f-86c7a3e2a49e {
-    padding: 18px 10px 14px;
-  }
-}
-</style><style id="holiday-banner-style">
-.notice-bar.holiday-banner {
-  background: linear-gradient(90deg, #7f1d1d 0%, #b91c1c 50%, #7f1d1d 100%);
-  color: #ffffff;
-  text-align: center;
-  padding: 11px 16px;
-  font-size: 0.92rem;
-  font-weight: 600;
-  line-height: 1.45;
-  border-bottom: 2px solid #e2b857;
-  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
-}
-.notice-bar.holiday-banner .holiday-inner {
-  max-width: 1120px;
-  margin: 0 auto;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 6px 12px;
-}
-.notice-bar.holiday-banner strong {
-  color: #fef08a;
-}
-.notice-bar.holiday-banner a {
-  color: #fde68a;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  font-weight: 700;
-  white-space: nowrap;
-}
-.notice-bar.holiday-banner a:hover {
-  color: #ffffff;
-}
-@media (max-width: 640px) {
-  .notice-bar.holiday-banner {
-    padding: 9px 12px;
-    font-size: 0.84rem;
-  }
-}
-</style></head>
-<body><div id="holiday-closure-banner" class="notice-bar holiday-banner" role="status" aria-live="polite">
-  <div class="holiday-inner">
-    <span id="holiday-banner-text">🎄 Merry Christmas &amp; Happy New Year! We are closed starting <strong>Monday, December 21, 2026</strong> and will return <strong>Tuesday, January 5, 2027</strong>.</span>
-    <a id="holiday-banner-cta" href="#appointment">Book for January →</a>
+</head>
+<body>
+  <div id="holiday-closure-banner" class="notice-bar holiday-banner" role="status" aria-live="polite">
+    <div class="holiday-inner">
+      <span id="holiday-banner-text">🎄 Merry Christmas &amp; Happy New Year! We are closed starting <strong>Monday, December 21, 2026</strong> and will return <strong>Tuesday, January 5, 2027</strong>.</span>
+      <a id="holiday-banner-cta" href="#appointment">Book for January →</a>
+    </div>
   </div>
-</div>
 
   <header>
     <div class="container nav">
@@ -1382,50 +1368,61 @@ header .nav {
     }
   </script>
 
-<script id="holiday-banner-script">
-(function () {
-  var copy = {
-    en: {
-      text: "🎄 Merry Christmas &amp; Happy New Year! We are closed starting <strong>Monday, December 21, 2026</strong> and will return <strong>Tuesday, January 5, 2027</strong>.",
-      cta: "Book for January →"
-    },
-    es: {
-      text: "🎄 ¡Feliz Navidad y Próspero Año Nuevo! Estaremos cerrados a partir del <strong>lunes 21 de diciembre de 2026</strong> y regresamos el <strong>martes 5 de enero de 2027</strong>.",
-      cta: "Agendar para enero →"
-    }
-  };
-  function syncBanner() {
-    var lang = (document.documentElement.getAttribute("lang") || "en").toLowerCase().startsWith("es") ? "es" : "en";
-    var textEl = document.getElementById("holiday-banner-text");
-    var ctaEl = document.getElementById("holiday-banner-cta");
-    if (textEl) textEl.innerHTML = copy[lang].text;
-    if (ctaEl) ctaEl.textContent = copy[lang].cta;
-  }
-  function enforceReopenMinDate() {
-    var dateInput = document.getElementById("appt-date");
-    if (dateInput) {
-      var reopenMin = "2027-01-05";
-      if (!dateInput.min || dateInput.min < reopenMin) {
-        dateInput.min = reopenMin;
+  <script id="holiday-banner-script">
+    (function () {
+      var REOPEN_UTC_MS = Date.parse("2027-01-05T14:00:00Z");
+      var banner = document.getElementById("holiday-closure-banner");
+      if (Date.now() >= REOPEN_UTC_MS) {
+        if (banner) banner.remove();
+        return;
       }
-      if (!dateInput.value || dateInput.value < reopenMin) {
-        dateInput.value = reopenMin;
+
+      var copy = {
+        en: {
+          text: "🎄 Merry Christmas &amp; Happy New Year! We are closed starting <strong>Monday, December 21, 2026</strong> and will return <strong>Tuesday, January 5, 2027</strong>.",
+          cta: "Book for January →"
+        },
+        es: {
+          text: "🎄 ¡Feliz Navidad y Próspero Año Nuevo! Estaremos cerrados a partir del <strong>lunes 21 de diciembre de 2026</strong> y regresamos el <strong>martes 5 de enero de 2027</strong>.",
+          cta: "Agendar para enero →"
+        }
+      };
+
+      function syncBanner() {
+        var lang = (document.documentElement.getAttribute("lang") || "en").toLowerCase().startsWith("es") ? "es" : "en";
+        var textEl = document.getElementById("holiday-banner-text");
+        var ctaEl = document.getElementById("holiday-banner-cta");
+        if (textEl) textEl.innerHTML = copy[lang].text;
+        if (ctaEl) ctaEl.textContent = copy[lang].cta;
       }
-    }
-  }
-  syncBanner();
-  enforceReopenMinDate();
-  if (typeof MutationObserver !== "undefined") {
-    new MutationObserver(syncBanner).observe(document.documentElement, {
-      attributes: true,
-      attributeFilter: ["lang"]
-    });
-  }
-  window.addEventListener("DOMContentLoaded", function () {
-    syncBanner();
-    enforceReopenMinDate();
-  });
-  setTimeout(enforceReopenMinDate, 0);
-})();
-</script></body>
+
+      function enforceReopenMinDate() {
+        var dateInput = document.getElementById("appt-date");
+        if (dateInput) {
+          var reopenMin = "2027-01-05";
+          if (!dateInput.min || dateInput.min < reopenMin) {
+            dateInput.min = reopenMin;
+          }
+          if (!dateInput.value || dateInput.value < reopenMin) {
+            dateInput.value = reopenMin;
+          }
+        }
+      }
+
+      syncBanner();
+      enforceReopenMinDate();
+      if (typeof MutationObserver !== "undefined") {
+        new MutationObserver(syncBanner).observe(document.documentElement, {
+          attributes: true,
+          attributeFilter: ["lang"]
+        });
+      }
+      window.addEventListener("DOMContentLoaded", function () {
+        syncBanner();
+        enforceReopenMinDate();
+      });
+      setTimeout(enforceReopenMinDate, 0);
+    })();
+  </script>
+</body>
 </html>
