@@ -475,9 +475,222 @@
       font-weight: 600;
       font-size: 0.88rem;
       color: var(--silver);
+      cursor: pointer;
+      font-family: inherit;
+      transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease, transform 0.15s ease;
     }
 
-    /* Services */
+    .brand-pill:hover {
+      border-color: var(--royal);
+      color: #ffffff;
+      transform: translateY(-1px);
+    }
+
+    /* Services & Brand Service Menu */
+    .service-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .service-tab {
+      padding: 9px 15px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background-color: var(--surface);
+      color: var(--silver);
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease, transform 0.15s ease;
+    }
+
+    .service-tab:hover {
+      border-color: rgba(37, 99, 235, 0.65);
+      color: #ffffff;
+    }
+
+    .service-tab.active {
+      background-color: var(--royal);
+      border-color: var(--royal);
+      color: #ffffff;
+      box-shadow: 0 4px 14px var(--royal-glow);
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+
+    .pkg-card {
+      background: linear-gradient(180deg, rgba(23, 35, 61, 0.72) 0%, rgba(16, 24, 43, 0.98) 100%);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .pkg-card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(147, 197, 253, 0.4);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.32);
+    }
+
+    .pkg-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+
+    .pkg-eyebrow {
+      font-size: 0.73rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #93c5fd;
+    }
+
+    .pkg-rate {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--gold);
+      background-color: rgba(226, 184, 87, 0.12);
+      border: 1px solid rgba(226, 184, 87, 0.35);
+      padding: 3px 9px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+
+    .pkg-card h3 {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 10px;
+      line-height: 1.25;
+    }
+
+    .pkg-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .pkg-list li {
+      position: relative;
+      padding-left: 18px;
+      font-size: 0.87rem;
+      color: var(--silver);
+      line-height: 1.4;
+    }
+
+    .pkg-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: #60a5fa;
+      font-weight: 800;
+    }
+
+    .pkg-footer {
+      padding-top: 12px;
+      border-top: 1px solid rgba(30, 45, 74, 0.9);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .pkg-btn {
+      width: 100%;
+      padding: 10px 14px;
+      font-size: 0.88rem;
+    }
+
+    .menu-footnote {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-bottom: 24px;
+      padding: 11px 14px;
+      background-color: rgba(16, 24, 43, 0.7);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+
+    .subgrid-heading {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 12px;
+      letter-spacing: 0.01em;
+    }
+
+    .selected-service-bar {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 12px;
+      margin-bottom: 14px;
+      border-radius: 8px;
+      background-color: rgba(37, 99, 235, 0.15);
+      border: 1px solid rgba(37, 99, 235, 0.45);
+      font-size: 0.85rem;
+    }
+
+    .selected-service-bar.visible {
+      display: flex;
+    }
+
+    .selected-service-info {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+    }
+
+    .selected-service-lbl {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #93c5fd;
+      font-weight: 700;
+    }
+
+    .selected-service-name {
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    .selected-service-clear {
+      background: transparent;
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      color: var(--silver);
+      border-radius: 6px;
+      padding: 4px 8px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .selected-service-clear:hover {
+      border-color: #ffffff;
+      color: #ffffff;
+    }
+
     .grid-3 {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
@@ -773,6 +986,21 @@
         padding: 9px 12px;
         font-size: 0.84rem;
       }
+      .service-tabs {
+        gap: 6px;
+        padding-bottom: 12px;
+      }
+      .service-tab {
+        padding: 8px 11px;
+        font-size: 0.8rem;
+      }
+      .menu-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+      .pkg-card {
+        padding: 16px;
+      }
     }
   </style>
 </head>
@@ -884,23 +1112,40 @@
 
     <section id="services">
       <div class="container">
-        <h2 class="section-title" data-i18n="services_title">Core Services &amp; Makes</h2>
-        <p class="section-subtitle" data-i18n="services_sub">Specialized care for European &amp; exotic vehicles—from routine maintenance to engine rebuilds.</p>
+        <h2 class="section-title" data-i18n="services_title">Factory Maintenance &amp; Service Menu</h2>
+        <p class="section-subtitle" data-i18n="services_sub">Select your make to see what's included in our most requested services—from Mercedes Service A/B and BMW intervals to Porsche care and Pre-Purchase Inspections.</p>
 
-        <div class="brands-grid" style="margin-bottom: 18px;">
-          <div class="brand-pill">Porsche</div>
-          <div class="brand-pill">Mercedes-Benz</div>
-          <div class="brand-pill">BMW</div>
-          <div class="brand-pill">Audi</div>
-          <div class="brand-pill">Volkswagen</div>
-          <div class="brand-pill">Bentley</div>
-          <div class="brand-pill">Land Rover</div>
-          <div class="brand-pill">Lamborghini</div>
-          <div class="brand-pill">McLaren</div>
-          <div class="brand-pill">Volvo</div>
-          <div class="brand-pill">MINI</div>
+        <div class="service-tabs" id="service-tabs" role="tablist" aria-label="Filter services by make">
+          <button type="button" class="service-tab active" role="tab" aria-selected="true" data-tab="popular" data-i18n="tab_popular">Most Requested</button>
+          <button type="button" class="service-tab" role="tab" aria-selected="false" data-tab="mercedes">Mercedes-Benz</button>
+          <button type="button" class="service-tab" role="tab" aria-selected="false" data-tab="bmw">BMW &amp; MINI</button>
+          <button type="button" class="service-tab" role="tab" aria-selected="false" data-tab="porsche">Porsche</button>
+          <button type="button" class="service-tab" role="tab" aria-selected="false" data-tab="audi-vw">Audi &amp; VW</button>
+          <button type="button" class="service-tab" role="tab" aria-selected="false" data-tab="inspections" data-i18n="tab_inspections">Inspections &amp; Exotics</button>
         </div>
 
+        <div class="menu-grid" id="service-menu-grid" role="tabpanel" aria-live="polite"></div>
+
+        <div class="menu-footnote" data-i18n="menu_footnote">
+          Exact pricing is confirmed by VIN and engine spec before any work starts—always with factory-spec fluids, OEM/OE-quality parts, and itemized estimates.
+        </div>
+
+        <h3 class="subgrid-heading" data-i18n="makes_heading">Makes We Service</h3>
+        <div class="brands-grid" style="margin-bottom: 22px;">
+          <button type="button" class="brand-pill" data-jump-tab="porsche">Porsche</button>
+          <button type="button" class="brand-pill" data-jump-tab="mercedes">Mercedes-Benz</button>
+          <button type="button" class="brand-pill" data-jump-tab="bmw">BMW</button>
+          <button type="button" class="brand-pill" data-jump-tab="audi-vw">Audi</button>
+          <button type="button" class="brand-pill" data-jump-tab="audi-vw">Volkswagen</button>
+          <button type="button" class="brand-pill" data-jump-tab="inspections">Bentley</button>
+          <button type="button" class="brand-pill" data-jump-tab="inspections">Land Rover</button>
+          <button type="button" class="brand-pill" data-jump-tab="inspections">Lamborghini</button>
+          <button type="button" class="brand-pill" data-jump-tab="inspections">McLaren</button>
+          <button type="button" class="brand-pill" data-jump-tab="inspections">Volvo</button>
+          <button type="button" class="brand-pill" data-jump-tab="bmw">MINI</button>
+        </div>
+
+        <h3 class="subgrid-heading" data-i18n="repairs_heading">Full-Service Repairs &amp; Specialties</h3>
         <div class="grid-3">
           <div class="card">
             <h3 data-i18n="srv1_title">Computer Diagnostics</h3>
@@ -951,7 +1196,16 @@
               <input type="hidden" name="access_key" value="357b99eb-9c6a-4f52-a366-12a070c90cea" />
               <input type="hidden" name="subject" value="New EuroCars Appointment Request" />
               <input type="hidden" name="from_name" value="EuroCars Website" />
+              <input type="hidden" id="selected-service" name="selected_service" value="" />
               <input type="checkbox" name="botcheck" class="hidden" style="display: none;" />
+
+              <div id="selected-service-bar" class="selected-service-bar" role="status">
+                <div class="selected-service-info">
+                  <span class="selected-service-lbl" data-i18n="selected_service_lbl">Selected Service</span>
+                  <span id="selected-service-name" class="selected-service-name"></span>
+                </div>
+                <button type="button" id="selected-service-clear" class="selected-service-clear" data-i18n="selected_service_clear">Change</button>
+              </div>
 
               <div class="form-group">
                 <label for="name" data-i18n="form_name">Your Name</label>
@@ -1080,8 +1334,15 @@
         gal4: "Bentley & Porsche Service",
         gal5: "Classic & Modern Porsche Care",
         gal6: "Engine Rebuilds & Drivetrain",
-        services_title: "Core Services & Makes",
-        services_sub: "Specialized care for European & exotic vehicles—from routine maintenance to engine rebuilds.",
+        services_title: "Factory Maintenance & Service Menu",
+        services_sub: "Select your make to see what's included in our most requested services—from Mercedes Service A/B and BMW intervals to Porsche care and Pre-Purchase Inspections.",
+        tab_popular: "Most Requested",
+        tab_inspections: "Inspections & Exotics",
+        menu_footnote: "Exact pricing is confirmed by VIN and engine spec before any work starts—always with factory-spec fluids, OEM/OE-quality parts, and itemized estimates.",
+        makes_heading: "Makes We Service",
+        repairs_heading: "Full-Service Repairs & Specialties",
+        selected_service_lbl: "Selected Service",
+        selected_service_clear: "Change",
         srv1_title: "Computer Diagnostics",
         srv1_desc: "Factory-level fault scanning, check-engine lights & electrical testing.",
         srv2_title: "Scheduled Maintenance",
@@ -1153,8 +1414,15 @@
         gal4: "Servicio Bentley y Porsche",
         gal5: "Cuidado Porsche Clásico y Moderno",
         gal6: "Motores y Tren Motriz",
-        services_title: "Servicios Principales y Marcas",
-        services_sub: "Atención especializada para autos europeos y exóticos—desde mantenimiento hasta motores.",
+        services_title: "Menú de Servicio y Mantenimiento de Agencia",
+        services_sub: "Elige tu marca para ver qué incluye cada servicio más solicitado—desde Servicio A/B Mercedes y BMW hasta Porsche e Inspección Pre-Compra.",
+        tab_popular: "Más Solicitados",
+        tab_inspections: "Inspecciones y Exóticos",
+        menu_footnote: "Confirmamos el presupuesto exacto según tu VIN y motor antes de comenzar—siempre con fluidos de especificación de fábrica y refacciones OEM.",
+        makes_heading: "Marcas Que Atendemos",
+        repairs_heading: "Reparaciones Generales y Especialidades",
+        selected_service_lbl: "Servicio Seleccionado",
+        selected_service_clear: "Cambiar",
         srv1_title: "Diagnóstico por Computadora",
         srv1_desc: "Escaneo nivel agencia, luz de Check Engine y sistema eléctrico.",
         srv2_title: "Mantenimiento Programado",
@@ -1192,11 +1460,584 @@
       }
     };
 
+    /* Brand-by-Brand Service Catalog (Phase 2 Square-ready: set `price` or `squareUrl` per package) */
+    const SERVICE_CATALOG = [
+      {
+        id: "mb-service-a",
+        category: "mercedes",
+        popular: true,
+        price: null,
+        squareUrl: "",
+        vehicleHint: { en: "e.g. 2021 Mercedes-Benz GLE 350", es: "ej. 2021 Mercedes-Benz GLE 350" },
+        en: {
+          eyebrow: "Mercedes-Benz · Every 10,000 mi / 1 yr",
+          rateLabel: "VIN Quote",
+          title: "Mercedes-Benz Service A",
+          items: [
+            "Full synthetic Mercedes-spec oil & OEM fleece filter change",
+            "All under-hood fluid level checks & factory top-offs",
+            "Brake component, tire pressure & underbody safety inspection",
+            "ASSYST PLUS maintenance counter reset"
+          ],
+          cta: "Book Service A →"
+        },
+        es: {
+          eyebrow: "Mercedes-Benz · Cada 10,000 mi / 1 año",
+          rateLabel: "Cotizar por VIN",
+          title: "Servicio A Mercedes-Benz",
+          items: [
+            "Cambio de aceite 100% sintético spec Mercedes y filtro OEM",
+            "Revisión y nivelación de todos los fluidos de fábrica",
+            "Inspección de frenos, llantas y parte inferior",
+            "Reinicio de indicador de mantenimiento ASSYST PLUS"
+          ],
+          cta: "Agendar Servicio A →"
+        }
+      },
+      {
+        id: "mb-service-b",
+        category: "mercedes",
+        popular: true,
+        price: null,
+        squareUrl: "",
+        vehicleHint: { en: "e.g. 2020 Mercedes-Benz E 350", es: "ej. 2020 Mercedes-Benz E 350" },
+        en: {
+          eyebrow: "Mercedes-Benz · Every 20,000 mi / 2 yrs",
+          rateLabel: "VIN Quote",
+          title: "Mercedes-Benz Service B",
+          items: [
+            "Everything included in Mercedes-Benz Service A",
+            "Cabin dust / activated charcoal filter replacement",
+            "DOT 4 Plus brake fluid flush & exchange",
+            "Full suspension, drive belt, hose & leak inspection"
+          ],
+          cta: "Book Service B →"
+        },
+        es: {
+          eyebrow: "Mercedes-Benz · Cada 20,000 mi / 2 años",
+          rateLabel: "Cotizar por VIN",
+          title: "Servicio B Mercedes-Benz",
+          items: [
+            "Todo lo incluido en el Servicio A Mercedes-Benz",
+            "Cambio de filtro de cabina con carbón activado",
+            "Cambio y purga de líquido de frenos DOT 4 Plus",
+            "Inspección completa de suspensión, bandas y fugas"
+          ],
+          cta: "Agendar Servicio B →"
+        }
+      },
+      {
+        id: "mb-transmission",
+        category: "mercedes",
+        popular: false,
+        price: null,
+        squareUrl: "",
+        vehicleHint: { en: "e.g. 2019 Mercedes-Benz C 300 4MATIC", es: "ej. 2019 Mercedes-Benz C 300 4MATIC" },
+        en: {
+          eyebrow: "Mercedes-Benz · 40,000–60,000 mi",
+          rateLabel: "VIN Quote",
+          title: "Transmission & 4MATIC Fluid Service",
+          items: [
+            "7G-Tronic / 9G-Tronic automatic transmission fluid & filter pan service",
+            "Transfer case & differential fluid service on 4MATIC models",
+            "Factory fluid temperature fill check & seal inspection"
+          ],
+          cta: "Book Transmission Service →"
+        },
+        es: {
+          eyebrow: "Mercedes-Benz · 40,000–60,000 mi",
+          rateLabel: "Cotizar por VIN",
+          title: "Servicio de Transmisión y 4MATIC",
+          items: [
+            "Cambio de aceite y filtro de transmisión 7G-Tronic / 9G-Tronic",
+            "Servicio de diferencial y transfer en modelos 4MATIC",
+            "Nivelación a temperatura de fábrica e inspección de sellos"
+          ],
+          cta: "Agendar Servicio de Transmisión →"
+        }
+      },
+      {
+        id: "bmw-oil-cbs",
+        category: "bmw",
+        popular: true,
+        price: null,
+        squareUrl: "",
+        vehicleHint: { en: "e.g. 2021 BMW X5 xDrive40i", es: "ej. 2021 BMW X5 xDrive40i" },
+        en: {
+          eyebrow: "BMW & MINI · Every 7,500–10,000 mi",
+          rateLabel: "VIN Quote",
+          title: "BMW & MINI Oil + CBS Inspection",
+          items: [
+            "Full synthetic BMW LL-01 / LL-04 spec oil & OEM filter service",
+            "Condition Based Service (CBS) scan & dashboard reset",
+            "Brakes, tires, belts, hoses & fluid level inspection",
+            "Targeted check for common oil filter housing & valve cover leaks"
+          ],
+          cta: "Book BMW Oil Service →"
+        },
+        es: {
+          eyebrow: "BMW y MINI · Cada 7,500–10,000 mi",
+          rateLabel: "Cotizar por VIN",
+          title: "Aceite + Inspección CBS BMW y MINI",
+          items: [
+            "Aceite 100% sintético spec BMW LL-01 / LL-04 y filtro OEM",
+            "Escaneo Condition Based Service (CBS) y reinicio en tablero",
+            "Inspección de frenos, llantas, bandas y fluidos",
+            "Revisión de fugas comunes en base de filtro y tapa de punterías"
+          ],
+          cta: "Agendar Servicio BMW →"
+        }
+      },
+      {
+        id: "bmw-major",
+        category: "bmw",
+        popular: false,
+        price: null,
+        squareUrl: "",
+        vehicleHint: { en: "e.g. 2018 BMW 540i", es: "ej. 2018 BMW 540i" },
+        en: {
+          eyebrow: "BMW & MINI · 30,000–60,000 mi",
+          rateLabel: "VIN Quote",
+          title: "BMW Major Interval (Inspection II)",
+          items: [
+            "Engine air filter & cabin microfilter replacement",
+            "OEM spark plugs & ignition coil health check",
+            "Brake fluid flush & cooling system pressure check",
+            "Full control-module fault scan & road test"
+          ],
+          cta: "Book Major Service →"
+        },
+        es: {
+          eyebrow: "BMW y MINI · 30,000–60,000 mi",
+          rateLabel: "Cotizar por VIN",
+          title: "Mantenimiento Mayor BMW (Inspección II)",
+          items: [
+            "Cambio de filtro de aire de motor y microfiltro de cabina",
+            "Bujías OEM y revisión de bobinas de encendido",
+            "Cambio de líquido de frenos y prueba de presión al enfriamiento",
+            "Escaneo completo de módulos y prueba de manejo"
+          ],
+          cta: "Agendar Servicio Mayor →"
+        }
+      },
+      {
+        id: "bmw-cooling-leaks",
+        category: "bmw",
+        popular: false,
+        price: null,
+        squareUrl: "",
+        vehicleHint: { en: "e.g. 2017 BMW 330i", es: "ej. 2017 BMW 330i" },
+        en: {
+          eyebrow: "BMW & MINI · Preventative & Repair",
+          rateLabel: "VIN Quote",
+          title: "Cooling System & Oil Leak Service",
+          items: [
+            "Electric water pump, thermostat & expansion tank service",
+            "Oil filter housing gasket & valve cover gasket replacement",
+            "System pressure test & factory coolant vacuum bleed"
+          ],
+          cta: "Request Inspection →"
+        },
+        es: {
+          eyebrow: "BMW y MINI · Preventivo y Reparación",
+          rateLabel: "Cotizar por VIN",
+          title: "Sistema de Enfriamiento y Fugas de Aceite",
+          items: [
+            "Bomba de agua eléctrica, termostato y depósito de anticongelante",
+            "Empaques de base de filtro de aceite y tapa de punterías",
+            "Prueba de presión y purga al vacío con anticongelante OEM"
+          ],
+          cta: "Solicitar Revisión →"
+        }
+      },
+      {
+        id: "porsche-minor",
+        category: "porsche",
+        popular: true,
+        price: null,
+        squareUrl: "",
+        vehicleHint: { en: "e.g. 2020 Porsche Macan S / 911", es: "ej. 2020 Porsche Macan S / 911" },
+        en: {
+          eyebrow: "Porsche · Every 10,000 mi / 1 yr",
+          rateLabel: "VIN Quote",
+          title: "Porsche Annual / Minor Service",
+          items: [
+            "Porsche A40 / C40 spec full synthetic oil & OEM filter change",
+            "Underbody, brake rotor/pad, tire & fluid safety check",
+            "Factory fault-memory scan & service reminder reset",
+            "Road test & clear itemized inspection report"
+          ],
+          cta: "Book Porsche Service →"
+        },
+        es: {
+          eyebrow: "Porsche · Cada 10,000 mi / 1 año",
+          rateLabel: "Cotizar por VIN",
+          title: "Servicio Anual / Menor Porsche",
+          items: [
+            "Aceite 100% sintético spec Porsche A40 / C40 y filtro OEM",
+            "Inspección de frenos, llantas, fluidos y parte inferior",
+            "Escaneo de memoria de fallas y reinicio de servicio",
+            "Prueba de manejo y reporte detallado"
+          ],
+          cta: "Agendar Servicio Porsche →"
+        }
+      },
+      {
+        id: "porsche-major",
+        category: "porsche",
+        popular: false,
+        price: null,
+        squareUrl: "",
+        vehicleHint: { en: "e.g. 2019 Porsche Cayenne / 911 Carrera", es: "ej. 2019 Porsche Cayenne / 911 Carrera" },
+        en: {
+          eyebrow: "Porsche · 20,000–40,000 mi",
+          rateLabel: "VIN Quote",
+          title: "Porsche Major Maintenance",
+          items: [
+            "Everything in Minor Service + cabin & engine air filters",
+            "Spark plugs & drive belt inspection / replacement",
+            "Brake fluid flush & PDK / Tiptronic fluid interval check",
+            "Full diagnostic health check & photo-backed report"
+          ],
+          cta: "Book Major Maintenance →"
+        },
+        es: {
+          eyebrow: "Porsche · 20,000–40,000 mi",
+          rateLabel: "Cotizar por VIN",
+          title: "Mantenimiento Mayor Porsche",
+          items: [
+            "Todo lo del Servicio Menor + filtros de aire y cabina",
+            "Bujías e inspección / cambio de banda de accesorios",
+            "Líquido de frenos y revisión de servicio PDK / Tiptronic",
+            "Diagnóstico completo con reporte fotográfico"
+          ],
+          cta: "Agendar Mantenimiento Mayor →"
+        }
+      },
+      {
+        id: "porsche-classic",
+        category: "porsche",
+        popular: false,
+        price: null,
+        squareUrl: "",
+        vehicleHint: { en: "e.g. 1988 Porsche 911 / Boxster", es: "ej. 1988 Porsche 911 / Boxster" },
+        en: {
+          eyebrow: "Porsche · Air-Cooled & Modern",
+          rateLabel: "Specialist",
+          title: "Air-Cooled & Flat-6 Specialist Care",
+          items: [
+            "Classic air-cooled valve adjustments, tune-ups & leak repair",
+            "Flat-6 engine rebuilds, clutch & drivetrain service",
+            "Direct communication with our master Porsche mechanic"
+          ],
+          cta: "Consult on Your Porsche →"
+        },
+        es: {
+          eyebrow: "Porsche · Enfriados por Aire y Modernos",
+          rateLabel: "Especialista",
+          title: "Especialistas en Flat-6 y Clásicos",
+          items: [
+            "Ajuste de válvulas, afinación y fugas en Porsche clásicos",
+            "Reconstrucción de motores Flat-6, clutch y tren motriz",
+            "Trato directo con nuestro mecánico maestro especialista"
+          ],
+          cta: "Consultar sobre tu Porsche →"
+        }
+      },
+      {
+        id: "audi-vw-maint",
+        category: "audi-vw",
+        popular: false,
+        price: null,
+        squareUrl: "",
+        vehicleHint: { en: "e.g. 2020 Audi Q7 / VW Tiguan", es: "ej. 2020 Audi Q7 / VW Tiguan" },
+        en: {
+          eyebrow: "Audi & VW · 10k / 20k / 40k Intervals",
+          rateLabel: "VIN Quote",
+          title: "Audi & VW Factory Maintenance",
+          items: [
+            "VW 502 / 504 / 508 spec synthetic oil & OEM filter change",
+            "Cabin & engine air filters, spark plugs & brake fluid flush",
+            "Factory fault scan & service interval indicator reset",
+            "Turbo, PCV & timing system visual inspection"
+          ],
+          cta: "Book Audi / VW Service →"
+        },
+        es: {
+          eyebrow: "Audi y VW · Intervalos 10k / 20k / 40k",
+          rateLabel: "Cotizar por VIN",
+          title: "Mantenimiento de Agencia Audi y VW",
+          items: [
+            "Aceite sintético spec VW 502 / 504 / 508 y filtro OEM",
+            "Filtros de aire y cabina, bujías y líquido de frenos",
+            "Escaneo de fallas y reinicio de servicio en tablero",
+            "Inspección visual de turbo, válvula PCV y distribución"
+          ],
+          cta: "Agendar Servicio Audi / VW →"
+        }
+      },
+      {
+        id: "audi-vw-dsg",
+        category: "audi-vw",
+        popular: false,
+        price: null,
+        squareUrl: "",
+        vehicleHint: { en: "e.g. 2019 Audi S4 / VW GTI", es: "ej. 2019 Audi S4 / VW GTI" },
+        en: {
+          eyebrow: "Audi & VW · Every 40,000 mi",
+          rateLabel: "VIN Quote",
+          title: "DSG Transmission & Quattro Service",
+          items: [
+            "Factory DSG dual-clutch fluid & filter exchange",
+            "Haldex / Quattro AWD differential fluid service",
+            "Electronic temperature fill & clutch adaptation check"
+          ],
+          cta: "Book DSG / Quattro Service →"
+        },
+        es: {
+          eyebrow: "Audi y VW · Cada 40,000 mi",
+          rateLabel: "Cotizar por VIN",
+          title: "Servicio DSG y Tracción Quattro",
+          items: [
+            "Cambio de aceite y filtro para transmisión DSG",
+            "Servicio de fluido Haldex / diferencial Quattro AWD",
+            "Nivelación electrónica y revisión de adaptación de embragues"
+          ],
+          cta: "Agendar Servicio DSG →"
+        }
+      },
+      {
+        id: "ppi",
+        category: "inspections",
+        popular: true,
+        price: null,
+        squareUrl: "",
+        vehicleHint: { en: "e.g. 2018 Porsche 911 (Pre-Purchase)", es: "ej. 2018 Porsche 911 (Pre-Compra)" },
+        en: {
+          eyebrow: "All European & Exotics · Before You Buy",
+          rateLabel: "Flat-Rate Available",
+          title: "Pre-Purchase Inspection (PPI)",
+          items: [
+            "Full mechanical, lift & underbody leak/damage inspection",
+            "Factory-level computer scan across all vehicle modules",
+            "Road test + honest buy / negotiate / walk-away review",
+            "Great for local McAllen, RGV & out-of-town buyers"
+          ],
+          cta: "Schedule Pre-Purchase Inspection →"
+        },
+        es: {
+          eyebrow: "Europeos y Exóticos · Antes de Comprar",
+          rateLabel: "Tarifa Fija",
+          title: "Inspección Pre-Compra (PPI)",
+          items: [
+            "Revisión mecánica completa en elevador, fugas y suspensión",
+            "Escaneo de agencia en todos los módulos electrónicos",
+            "Prueba de manejo y opinión honesta antes de comprar",
+            "Ideal para compradores en McAllen, el RGV o foráneos"
+          ],
+          cta: "Agendar Inspección Pre-Compra →"
+        }
+      },
+      {
+        id: "diagnostics",
+        category: "inspections",
+        popular: true,
+        price: null,
+        squareUrl: "",
+        vehicleHint: { en: "e.g. 2020 Land Rover Range Rover", es: "ej. 2020 Land Rover Range Rover" },
+        en: {
+          eyebrow: "All Makes · Check Engine & Electrical",
+          rateLabel: "Flat-Rate Available",
+          title: "Factory-Level Computer Diagnostics",
+          items: [
+            "Dealer-grade scanning, live sensor data & electrical testing",
+            "Root-cause troubleshooting for warning lights & drivability",
+            "Photo-backed findings & itemized repair quote before work starts"
+          ],
+          cta: "Book Diagnostic Appointment →"
+        },
+        es: {
+          eyebrow: "Todas las Marcas · Check Engine y Eléctrico",
+          rateLabel: "Tarifa Fija",
+          title: "Diagnóstico Nivel Agencia",
+          items: [
+            "Escaneo profesional, datos en vivo y pruebas eléctricas",
+            "Detección real de fallas en testigos, motor y sensores",
+            "Evidencia con fotos y presupuesto claro antes de reparar"
+          ],
+          cta: "Agendar Diagnóstico →"
+        }
+      },
+      {
+        id: "exotic-care",
+        category: "inspections",
+        popular: false,
+        price: null,
+        squareUrl: "",
+        vehicleHint: { en: "e.g. Bentley Continental GT / Lamborghini Urus", es: "ej. Bentley Continental GT / Lamborghini Urus" },
+        en: {
+          eyebrow: "Bentley · Land Rover · Lamborghini · McLaren",
+          rateLabel: "Specialist Care",
+          title: "Exotic & Luxury Specialist Maintenance",
+          items: [
+            "Annual factory-spec synthetic oil & multi-fluid services",
+            "Air suspension, carbon-ceramic/performance brakes & cooling",
+            "Dedicated bay handling with direct master-mechanic updates"
+          ],
+          cta: "Request Exotic Service →"
+        },
+        es: {
+          eyebrow: "Bentley · Land Rover · Lamborghini · McLaren",
+          rateLabel: "Especialista",
+          title: "Mantenimiento para Exóticos y Lujo",
+          items: [
+            "Servicio anual de aceite sintético y fluidos especificación OEM",
+            "Suspensión de aire, frenos de alto desempeño y enfriamiento",
+            "Atención dedicada en bahía con trato directo del mecánico"
+          ],
+          cta: "Solicitar Servicio Exótico →"
+        }
+      }
+    ];
+
     let currentLang = "en";
+    let activeServiceTab = "popular";
+    let selectedServiceObj = null;
+    let lastAutoFilledIssue = "";
+
     const langToggle = document.getElementById("lang-toggle");
     const waNav = document.getElementById("whatsapp-nav");
     const waHero = document.getElementById("whatsapp-hero");
     const waLoc = document.getElementById("whatsapp-loc");
+    const menuGrid = document.getElementById("service-menu-grid");
+    const serviceTabs = document.querySelectorAll(".service-tab");
+    const brandPills = document.querySelectorAll(".brand-pill[data-jump-tab]");
+    const selectedServiceInput = document.getElementById("selected-service");
+    const selectedServiceBar = document.getElementById("selected-service-bar");
+    const selectedServiceNameEl = document.getElementById("selected-service-name");
+    const selectedServiceClearBtn = document.getElementById("selected-service-clear");
+    const vehicleInput = document.getElementById("vehicle");
+    const issueInput = document.getElementById("issue");
+
+    function updateSelectedServiceUI() {
+      if (!selectedServiceObj) {
+        if (selectedServiceInput) selectedServiceInput.value = "";
+        if (selectedServiceBar) selectedServiceBar.classList.remove("visible");
+        return;
+      }
+      const localizedTitle = selectedServiceObj[currentLang].title;
+      if (selectedServiceInput) selectedServiceInput.value = selectedServiceObj.en.title;
+      if (selectedServiceNameEl) selectedServiceNameEl.textContent = localizedTitle;
+      if (selectedServiceBar) selectedServiceBar.classList.add("visible");
+      if (vehicleInput && selectedServiceObj.vehicleHint) {
+        vehicleInput.placeholder = selectedServiceObj.vehicleHint[currentLang] || translations[currentLang].ph_vehicle;
+      }
+    }
+
+    function selectServicePackage(pkg) {
+      if (pkg.squareUrl) {
+        window.open(pkg.squareUrl, "_blank", "noopener");
+        return;
+      }
+      selectedServiceObj = pkg;
+      updateSelectedServiceUI();
+
+      if (issueInput) {
+        const prefix = `${pkg[currentLang].title} — `;
+        const currentVal = issueInput.value.trim();
+        if (!currentVal || currentVal === lastAutoFilledIssue.trim()) {
+          issueInput.value = prefix;
+          lastAutoFilledIssue = prefix;
+        }
+      }
+
+      const apptSection = document.getElementById("appointment");
+      if (apptSection) {
+        apptSection.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+      setTimeout(() => {
+        if (vehicleInput && !vehicleInput.value.trim()) {
+          vehicleInput.focus({ preventScroll: true });
+        }
+      }, 450);
+    }
+
+    function renderServiceMenu() {
+      if (!menuGrid) return;
+      const items = activeServiceTab === "popular"
+        ? SERVICE_CATALOG.filter((p) => p.popular)
+        : SERVICE_CATALOG.filter((p) => p.category === activeServiceTab);
+
+      menuGrid.innerHTML = "";
+      items.forEach((pkg) => {
+        const copy = pkg[currentLang];
+        const card = document.createElement("article");
+        card.className = "pkg-card";
+        card.setAttribute("data-pkg-id", pkg.id);
+
+        const rateText = pkg.price ? pkg.price : copy.rateLabel;
+        const listHtml = copy.items.map((line) => `<li>${line}</li>`).join("");
+
+        card.innerHTML = `
+          <div>
+            <div class="pkg-meta">
+              <span class="pkg-eyebrow">${copy.eyebrow}</span>
+              <span class="pkg-rate">${rateText}</span>
+            </div>
+            <h3>${copy.title}</h3>
+            <ul class="pkg-list">${listHtml}</ul>
+          </div>
+          <div class="pkg-footer">
+            <button type="button" class="btn btn-primary pkg-btn">${copy.cta}</button>
+          </div>
+        `;
+
+        const btn = card.querySelector(".pkg-btn");
+        if (btn) {
+          btn.addEventListener("click", () => selectServicePackage(pkg));
+        }
+        menuGrid.appendChild(card);
+      });
+    }
+
+    function setActiveServiceTab(tabId) {
+      activeServiceTab = tabId;
+      serviceTabs.forEach((tab) => {
+        const isActive = tab.getAttribute("data-tab") === tabId;
+        tab.classList.toggle("active", isActive);
+        tab.setAttribute("aria-selected", isActive ? "true" : "false");
+      });
+      renderServiceMenu();
+    }
+
+    serviceTabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        setActiveServiceTab(tab.getAttribute("data-tab") || "popular");
+      });
+    });
+
+    brandPills.forEach((pill) => {
+      pill.addEventListener("click", () => {
+        const targetTab = pill.getAttribute("data-jump-tab");
+        if (targetTab) {
+          setActiveServiceTab(targetTab);
+          const servicesSec = document.getElementById("services");
+          if (servicesSec) servicesSec.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
+    });
+
+    if (selectedServiceClearBtn) {
+      selectedServiceClearBtn.addEventListener("click", () => {
+        if (issueInput && issueInput.value.trim() === lastAutoFilledIssue.trim()) {
+          issueInput.value = "";
+        }
+        lastAutoFilledIssue = "";
+        selectedServiceObj = null;
+        updateSelectedServiceUI();
+        if (vehicleInput) vehicleInput.placeholder = translations[currentLang].ph_vehicle;
+      });
+    }
 
     function setLanguage(lang) {
       currentLang = lang;
@@ -1226,7 +2067,12 @@
           ? "🌐 Hablamos Español (Traducir)"
           : "🌐 View in English";
       }
+
+      renderServiceMenu();
+      updateSelectedServiceUI();
     }
+
+    renderServiceMenu();
 
     if (langToggle) {
       langToggle.addEventListener("click", () => {
@@ -1304,6 +2150,7 @@
         const e164Phone = digitsOnly.length === 10 ? `1${digitsOnly}` : digitsOnly;
         const vehicle = (formData.get("vehicle") || "").toString().trim();
         const issue = (formData.get("issue") || "").toString().trim();
+        const selectedService = (formData.get("selected_service") || "").toString().trim();
         const preferredDate = (formData.get("preferred_date") || "").toString();
         const preferredTime = (formData.get("preferred_time") || "").toString();
 
@@ -1321,6 +2168,7 @@
           name: customerName,
           phone: rawPhone,
           vehicle,
+          selectedService,
           issue,
           preferredDate,
           preferredTime,
